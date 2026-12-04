@@ -114,6 +114,7 @@ Contributions are welcome! Please submit a pull request or open an issue if you 
 | [WrenAI](https://getwren.ai/oss) | Open-source GenBI AI Agent. Text2SQL made Easy! | [Documentation](https://docs.getwren.ai/oss/overview/introduction) \| [GitHub](https://github.com/Canner/WrenAI) |
 | [Google GenAI Toolbox for Databases](https://googleapis.github.io/genai-toolbox/getting-started/introduction/) | Gen AI Toolbox for Databases is an open-source server that makes it easier to build Gen AI tools for interacting with databases. | [Blog](https://cloud.google.com/blog/products/ai-machine-learning/announcing-gen-ai-toolbox-for-databases-get-started-today) \| [Documentation](https://googleapis.github.io/genai-toolbox/getting-started/introduction/) \| [GitHub](https://github.com/googleapis/genai-toolbox) |
 | [Vanna AI](https://vanna.ai/) | The fastest way to get actionable insights from your SQL database just by asking questions. | [Documentation](https://vanna.ai/docs/) \| [GitHub](https://github.com/vanna-ai/vanna) |
+| [Present of AI](https://presentofai.com/) | Open CC BY 4.0 AI timeline dataset (5,200+ sourced events), daily 16,700+ AI job openings tracker, and read-only MCP endpoint | [MCP](https://presentofai.com/mcp) \| [Dataset](https://github.com/techa-ai/ai-timeline-dataset) |
 
 ## Coding Agents
 
