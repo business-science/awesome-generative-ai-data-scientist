@@ -114,6 +114,7 @@ Contributions are welcome! Please submit a pull request or open an issue if you 
 | [WrenAI](https://getwren.ai/oss) | Open-source GenBI AI Agent. Text2SQL made Easy! | [Documentation](https://docs.getwren.ai/oss/overview/introduction) \| [GitHub](https://github.com/Canner/WrenAI) |
 | [Google GenAI Toolbox for Databases](https://googleapis.github.io/genai-toolbox/getting-started/introduction/) | Gen AI Toolbox for Databases is an open-source server that makes it easier to build Gen AI tools for interacting with databases. | [Blog](https://cloud.google.com/blog/products/ai-machine-learning/announcing-gen-ai-toolbox-for-databases-get-started-today) \| [Documentation](https://googleapis.github.io/genai-toolbox/getting-started/introduction/) \| [GitHub](https://github.com/googleapis/genai-toolbox) |
 | [Vanna AI](https://vanna.ai/) | The fastest way to get actionable insights from your SQL database just by asking questions. | [Documentation](https://vanna.ai/docs/) \| [GitHub](https://github.com/vanna-ai/vanna) |
+| [SEC XBRL GAAP Financials MCP](https://github.com/theluckystrike/sec-xbrl-gaap-financials-mcp) | Zero-key MCP server giving data science agents live access to SEC XBRL company facts, balance sheets, and revenue history. | [GitHub](https://github.com/theluckystrike/sec-xbrl-gaap-financials-mcp) \| [Docs](https://mcpstamp.com/free-servers/sec-xbrl-gaap-financials-mcp/) |
 
 ## Coding Agents
 
