@@ -276,6 +276,7 @@ Contributions are welcome! Please submit a pull request or open an issue if you 
 | [ScrapeGraphAI](https://scrapegraphai.com/) | A web scraping Python library that uses LLM and direct graph logic to create scraping pipelines for websites and local documents (XML, HTML, JSON, Markdown, etc.). | [Documentation](https://docs.scrapegraphai.com/) \| [GitHub](https://github.com/ScrapeGraphAI/Scrapegraph-ai) |
 | [Scrapling](https://github.com/D4Vinci/Scrapling) | 🕷️ Undetectable, Lightning-Fast, and Adaptive Web Scraping for Python. | [GitHub](https://github.com/D4Vinci/Scrapling) |
 | [Firecrawl](https://www.firecrawl.dev/) | 🔥 Turn entire websites into LLM-ready markdown or structured data. Scrape, crawl, and extract with a single API. | [Documentation](https://docs.firecrawl.dev/) \| [GitHub](https://github.com/mendableai/firecrawl) |
+| [SpecStream](https://specstream.ai) | Live web search and public scientific register engine indexing NIH PubMed, ClinicalTrials.gov, PubChem, and OpenAlex with REST and MCP APIs. |
 
 ## Agents and Tools (Build Your Own)
 
