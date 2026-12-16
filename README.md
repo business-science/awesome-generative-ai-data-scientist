@@ -319,6 +319,7 @@ Contributions are welcome! Please submit a pull request or open an issue if you 
 |-------------|------------------|-----------|
 | [E2B](https://e2b.dev/) | E2B is an open-source runtime for executing AI-generated code in secure cloud sandboxes. Made for agentic & AI use cases. | [Documentation](https://e2b.dev/docs) \| [GitHub](https://github.com/e2b-dev/e2b) |
 | [AutoGen Docker Code Executor](https://microsoft.github.io/autogen/stable/reference/python/autogen_ext.code_executors.docker.html#autogen_ext.code_executors.docker.DockerCommandLineCodeExecutor) | Executes code through a command line environment in a Docker container. | [Documentation](https://microsoft.github.io/autogen/stable/reference/python/autogen_ext.code_executors.docker.html#autogen_ext.code_executors.docker.DockerCommandLineCodeExecutor) |
+| [TestMu Embody](https://www.testmuai.com/embody/) | Hosted agent sandbox where AI agents lease real machines by the minute over MCP: Linux desktop, macOS with Xcode, iOS Simulator, Android emulator and real phones. Agents run commands and drive the screen; machines are wiped at release. | [Documentation](https://www.testmuai.com/support/docs/embody-overview/) \| [GitHub](https://github.com/LambdaTest/embody) |
 
 ## Browser Control Agents
 
