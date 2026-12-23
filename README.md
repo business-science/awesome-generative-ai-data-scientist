@@ -173,6 +173,7 @@ Contributions are welcome! Please submit a pull request or open an issue if you 
 | [Google Gemini](https://github.com/google-gemini/generative-ai-python) | The official Python library for the Google Gemini API. | [GitHub](https://github.com/google-gemini/generative-ai-python) |
 | [Ollama](https://github.com/ollama/ollama) | Get up and running with large language models locally. | [GitHub](https://github.com/ollama/ollama) |
 | [Grok](https://github.com/groq/groq-python) | The official Python library for the Groq API. | [GitHub](https://github.com/groq/groq-python) |
+| [MixAI](https://imixai.xyz/) | Public price catalog for comparing language models before running experiments. API calls are paid. | [Model catalog](https://imixai.xyz/pricing) |
 
 ## Open Source LLM Models
 
