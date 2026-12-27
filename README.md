@@ -127,6 +127,7 @@ Contributions are welcome! Please submit a pull request or open an issue if you 
 |-------------|------------------|-----------|
 | [HuggingFace OpenDeepResearch](https://huggingface.co/blog/open-deep-research) | Open version of OpenAI's Deep Research agent. | [Blog](https://huggingface.co/blog/open-deep-research) \| [Example](https://github.com/huggingface/smolagents/blob/gaia-submission-r1/examples/open_deep_research/visual_vs_text_browser.ipynb) \| [GitHub](https://github.com/huggingface/smolagents/tree/gaia-submission-r1/examples/open_deep_research) |
 | [OpenDeepResearcher](https://github.com/mshumer/OpenDeepResearcher) | AI researcher that continuously searches for information based on a user query until the system is confident that it has gathered all the necessary details. | [GitHub](https://github.com/mshumer/OpenDeepResearcher) |
+| [IPtorch](https://iptorch.com/mechanical-prior-art-search) | Pay-per-run US and EP mechanical patent prior-art search and claim charts | Free MCP / Pay-per-run |
 
 ## AI Frameworks (Build Your Own)
 
