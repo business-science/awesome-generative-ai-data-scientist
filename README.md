@@ -465,3 +465,5 @@ Contributions are welcome! Please submit a pull request or open an issue if you 
 | **Course** | **Description** | **Links** |
 |------------|------------------|-----------|
 | **8-Week AI Bootcamp To Become A Generative AI-Data Scientist** | Focused on helping you become a Generative AI Data Scientist. Learn how to build and deploy AI-powered data science solutions using LangChain, LangGraph, Pandas, Scikit Learn, Streamlit, AWS, Bedrock, and EC2. | [Enroll Here](https://learn.business-science.io/generative-ai-bootcamp-enroll) |
+
+- [AI Chat Exporter](https://neocortexai.in/ai-chat-exporter) - Privacy-first Chrome extension to export ChatGPT, Claude, Gemini, and DeepSeek conversations to PDF, Markdown, and JSON locally.
